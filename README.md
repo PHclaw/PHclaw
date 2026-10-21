@@ -6,6 +6,15 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Building+AI+Agents+that+actually+work;Turning+dirty+data+into+trained+models;Open+Source+%7C+Ship+Fast+%7C+Learn+Always&size=22" alt="Typing SVG" />
 
+<br/>
+
+<a href="http://159.75.21.251:3000/">
+  <img src="https://img.shields.io/badge/🤖_AgentFlow-在线体验_Live_Demo-2196F3?style=for-the-badge&logo=rocket&logoColor=white" />
+</a>
+<a href="https://github.com/PHclaw/smeltlab">
+  <img src="https://img.shields.io/badge/🧪_SmeltLab-刚发布_New-FF6B35?style=for-the-badge" />
+</a>
+
 </div>
 
 ---
@@ -67,30 +76,60 @@ I start projects from **real pain points**:
 
 ## 🌟 Featured Projects / 拿得出手的项目
 
-> 这几个是我花最多心思、也觉得最有用的项目 👇
+### 🤖 AgentFlow — AI Agent 部署平台 `22⭐ · 🔥 明星项目`
+
+<div align="center">
+
+**一句话**：让 Agent 部署像 Docker 一样简单
+
+<a href="http://159.75.21.251:3000/">
+  <img src="https://img.shields.io/badge/👉_点击在线体验-Try_Live_Demo-2196F3?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://github.com/PHclaw/agentflow">
+  <img src="https://img.shields.io/badge/📦_查看源码-View_Source-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### 🤖 [AgentFlow](https://github.com/PHclaw/agentflow)
-**AI Agent 部署平台** — `22⭐`
-
-> 一句话：让 Agent 部署像 Docker 一样简单
-
-- 可视化编排 Agent 工作流
-- 一键部署到云端或本地
-- 监控、日志、版本管理全集成
-
-```
-⭐ 如果你也被 Agent 部署折磨过，来试试
-```
+**核心功能 / Features**
+- 🎨 可视化编排 Agent 工作流
+- 🚀 一键部署到云端或本地
+- 📊 监控、日志、版本管理全集成
+- 🔌 插件化架构，支持自定义扩展
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
+
+**技术亮点 / Highlights**
+- 拖拽式流程编排，零代码上手
+- 支持多模型后端（OpenAI / Claude / 本地模型）
+- 内置 Agent 市场，一键复用模板
+- 完整的 API 文档和 SDK
+
+</td>
+</tr>
+</table>
+
+```python
+# 如果你也被 Agent 部署折磨过，来试试 👇
+# If you've been tortured by agent deployment, give it a try 👇
+http://159.75.21.251:3000/
+```
+
+---
+
+### 更多项目 / More Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
 
 ### 🧪 [SmeltLab](https://github.com/PHclaw/smeltlab)
-**AI 数据清洗 + 一键建模** — `刚发布`
+**AI 数据清洗 + 一键建模** `刚发布`
 
 > 上传脏数据 → 说一句话 → 拿到干净数据和模型
 
@@ -100,12 +139,10 @@ I start projects from **real pain points**:
 - 💬 对话式操作，过程全程可见
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🧠 [Engram](https://github.com/PHclaw/engram)
-**Agent 统一记忆层** — `2⭐`
+**Agent 统一记忆层** `2⭐`
 
 > One memory for all your agents. Local, portable, MCP-native.
 
@@ -114,16 +151,16 @@ I start projects from **real pain points**:
 - 跨 Agent 共享记忆上下文
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 💕 [AI Love Analysis](https://github.com/PHclaw/ai-love-analysis)
-**情侣聊天潜台词分析** — `2⭐`
+**情侣聊天潜台词分析** `2⭐`
 
 > 上传微信聊天截图 → AI 分析真实意图
 
 - 意图概率 + 真实心理 + 危险等级
 - 可复制的回复话术
-- **这个项目教我做产品：解决真实痛点比技术炫酷更重要**
+- **解决真实痛点比技术炫酷更重要**
 
 </td>
 </tr>
@@ -208,6 +245,9 @@ def my_contribution_philosophy():
 <a href="https://github.com/PHclaw">
   <img src="https://img.shields.io/badge/GitHub-PHclaw-181717?style=for-the-badge&logo=github" />
 </a>
+<a href="http://159.75.21.251:3000/">
+  <img src="https://img.shields.io/badge/🤖_AgentFlow_Live-在线体验-2196F3?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
 </p>
 
@@ -222,6 +262,14 @@ def my_contribution_philosophy():
 
 **如果我的项目对你有帮助，给个 ⭐ Star 支持一下！**<br/>
 **If my projects help you, consider giving them a ⭐ Star!**
+
+<br/>
+
+<a href="http://159.75.21.251:3000/">
+  <img src="https://img.shields.io/badge/👉_试试_AgentFlow-http://159.75.21.251:3000-2196F3?style=for-the-badge&logo=rocket&logoColor=white" />
+</a>
+
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=PHclaw&color=2196F3&style=for-the-badge" alt="Profile views" />
 
