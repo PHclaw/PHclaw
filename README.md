@@ -4,14 +4,8 @@
 
 **AI Application Developer · Building tools that turn ideas into reality**
 
-<br/>
-
 <a href="http://159.75.21.251:3000/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/🤖_Try_AgentFlow_Live-Online_Demo-2196F3?style=for-the-badge&logo=rocket&logoColor=white">
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/🤖_Try_AgentFlow_Live-Online_Demo-2196F3?style=for-the-badge&logo=rocket&logoColor=white">
-    <img alt="AgentFlow Live Demo" src="https://img.shields.io/badge/🤖_Try_AgentFlow_Live-Online_Demo-2196F3?style=for-the-badge&logo=rocket&logoColor=white">
-  </picture>
+  <img src="https://img.shields.io/badge/🤖_Try_AgentFlow_Live-Online_Demo-2196F3?style=for-the-badge&logo=rocket&logoColor=white" alt="AgentFlow Live Demo" />
 </a>
 <a href="https://github.com/PHclaw/smeltlab">
   <img src="https://img.shields.io/badge/🧪_SmeltLab-Just_Launched-FF6B35?style=for-the-badge" alt="SmeltLab" />
@@ -27,11 +21,9 @@
 
 ---
 
-## About Me
+## 🐧 About Me
 
-🐧 **PH penguin** — I build AI agents that solve real problems, not just demo problems.
-
-**149 original repos · 223 stars · TypeScript & Python** — explore them all on the interactive [project wheel](https://phclaw.github.io/) 🎡
+I build AI agents that solve real problems, not just demo problems.
 
 I believe great AI tools should deliver value to everyone — no prompt engineering, no environment setup, just upload your data and get results. Every project I build starts from a real pain point:
 
@@ -39,6 +31,8 @@ I believe great AI tools should deliver value to everyone — no prompt engineer
 - **Agents have no memory?** → Created a local memory layer
 - **Deploying agents is painful?** → Made a one-click deployment platform
 
+> **149 original repos · 223 stars · TypeScript & Python** — explore them all on the interactive [project wheel](https://phclaw.github.io/) 🎡
+>
 > **Motto**: `Ship it, then polish.` 🚢✨
 
 ---
@@ -47,27 +41,31 @@ I believe great AI tools should deliver value to everyone — no prompt engineer
 
 ### 🤖 [AgentFlow](https://github.com/PHclaw/agentflow) — AI Agent Deployment Platform
 
-<div align="center">
-
-**Deploy agents as easily as Docker containers**
-
-[![Try Live Demo](https://img.shields.io/badge/👉_Try_Live_Demo-http://159.75.21.251:3000-2196F3?style=for-the-badge&logo=googlechrome&logoColor=white)](http://159.75.21.251:3000/)
-[![View Source](https://img.shields.io/badge/📦_View_Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PHclaw/agentflow)
-
-</div>
-
 <table>
 <tr>
-<td>
+<td width="46%" valign="top">
+
+<img src="https://raw.githubusercontent.com/PHclaw/agentflow/master/assets/screens/02-dashboard.png" alt="AgentFlow dashboard — real product screenshot" width="100%" />
+
+<p align="center">
+
+[![Try Live Demo](https://img.shields.io/badge/👉_Live_Demo-159.75.21.251:3000-2196F3?style=flat-square&logo=googlechrome&logoColor=white)](http://159.75.21.251:3000/)
+[![Source](https://img.shields.io/badge/📦_Source-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHclaw/agentflow)
+
+`46⭐ · 🔥 Most Popular Project`
+
+</p>
+
+</td>
+<td width="54%" valign="top">
+
+**Deploy agents as easily as Docker containers**
 
 **Core Features**
 - 🎨 Visual workflow builder for agents
 - 🚀 One-click deployment to cloud or local
 - 📊 Built-in monitoring, logging, and version control
 - 🔌 Plugin architecture with custom extensions
-
-</td>
-<td>
 
 **Technical Highlights**
 - Drag-and-drop flow editor, zero-code setup
@@ -78,10 +76,6 @@ I believe great AI tools should deliver value to everyone — no prompt engineer
 </td>
 </tr>
 </table>
-
-<img src="https://raw.githubusercontent.com/PHclaw/agentflow/master/assets/screens/02-dashboard.png" alt="AgentFlow dashboard — real product screenshot" width="720" />
-
-`46⭐ · 🔥 Most Popular Project`
 
 ---
 
@@ -99,7 +93,6 @@ Upload dirty data → Say one sentence → Get clean data and a trained model
 - 🩺 Health score 0-100
 - 🧹 9 preset cleaning ops + diff review
 - 🚀 One-click AutoML (RF / GBM / NN)
-- 💬 Conversational interface, fully visible process
 
 `Just launched`
 
@@ -112,7 +105,7 @@ Upload dirty data → Say one sentence → Get clean data and a trained model
 One memory for all your agents. Local, portable, MCP-native.
 
 - Local storage, data never leaves your machine
-- MCP-native, compatible with major agent frameworks
+- MCP-native, compatible with major frameworks
 - Cross-agent memory sharing
 
 `2⭐`
@@ -125,17 +118,14 @@ One memory for all your agents. Local, portable, MCP-native.
 
 Upload WeChat screenshots → AI analyzes true intent
 
-- Intent probability + real psychology + risk level
+- Intent probability + risk level
 - Copy-paste reply suggestions
-- **Solving real pain points > fancy tech**
+- **Real pain points > fancy tech**
 
 `2⭐`
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td width="50%" valign="top">
 
@@ -203,48 +193,44 @@ Open-source Screen Studio alternative with AI voiceover.
 
 I don't just build my own projects — I also fix bugs in others 🐛
 
-### Notable PRs
-
 - 🛡️ **[mem0](https://github.com/mem0ai/mem0)** — Security fixes, Docker hardening, Qdrant concurrent write protection
 - 🔍 **[open-webui](https://github.com/open-webui/open-webui)** — DuckDuckGo search fix, SearXNG language handling
 - 📸 **[browser-use](https://github.com/browser-use/browser-use)** — Screenshot auto-compression for LLM context optimization
 - 🔄 **[deer-flow](https://github.com/bytedance/deer-flow)** — Event loop lifecycle fix in async memory updater
 
-```python
-def my_contribution_philosophy():
-    return {
-        "focus": ["Security 🔒", "Performance ⚡", "Bug fixes 🐛", "DX improvements 🔧"],
-        "approach": "Minimal, surgical patches — fix the root cause, not the symptom",
-        "preference": "PRs > issues > comments"
-    }
-```
+> **Contribution philosophy** — focus: security 🔒 / performance ⚡ / bug fixes 🐛 / DX 🔧 · approach: minimal, surgical patches that fix the root cause · preference: PRs > issues > comments
 
 ---
 
 ## 📈 Currently Working On
 
-<div align="center">
-
-🚀 **AgentFlow v2** — Advanced agent orchestration capabilities
-🧪 **SmeltLab** — Multi-class support and hyperparameter search
-🧠 **Engram** — MCP protocol support and cross-agent memory sharing
-📝 **Writing** — Sharing lessons learned along the way
-
-</div>
+- 🚀 **AgentFlow v2** — advanced agent orchestration capabilities
+- 🧪 **SmeltLab** — multi-class support and hyperparameter search
+- 🧠 **Engram** — MCP protocol support and cross-agent memory sharing
+- 📝 **Writing** — sharing lessons learned along the way
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<table>
+<tr>
+<td width="50%">
 
-<img src="https://github-readme-stats.vercel.app/api?username=PHclaw&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=PHclaw&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="GitHub Stats" width="100%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PHclaw&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&langs_count=6" alt="Top Languages" />
+</td>
+<td width="50%">
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PHclaw&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&langs_count=6" alt="Top Languages" width="100%" />
+
+</td>
+</tr>
+</table>
+
+<p align="center">
 <img src="https://streak-stats.demolab.com?user=PHclaw&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub Streak" />
-
-</div>
+</p>
 
 ---
 
@@ -253,26 +239,22 @@ def my_contribution_philosophy():
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-PHclaw-181717?style=for-the-badge&logo=github)](https://github.com/PHclaw)
-[![AgentFlow Live](https://img.shields.io/badge/🤖_AgentFlow_Live-Try_It_Now-2196F3?style=for-the-badge&logo=rocket&logoColor=white)](http://159.75.21.251:3000/)
 [![Homepage](https://img.shields.io/badge/🌐_Homepage-Project_Wheel-D97757?style=for-the-badge&logo=web&logoColor=white)](https://phclaw.github.io/)
 [![Academic](https://img.shields.io/badge/🎓_Academic-Zaneph1-8A7FA6?style=for-the-badge&logo=graduationcap&logoColor=white)](https://github.com/Zaneph1)
+[![AgentFlow Live](https://img.shields.io/badge/🤖_AgentFlow_Live-Try_It_Now-2196F3?style=for-the-badge&logo=rocket&logoColor=white)](http://159.75.21.251:3000/)
 
 ### 💭 Questions I'm Thinking About
 
 > **"What's the ultimate form of AI tools?"**
 > I believe it's when users don't even notice the AI — they just think "this tool is amazing."
 
----
-
 **If my projects help you, consider giving them a ⭐ Star — it makes a big difference!**
-
-<br/>
 
 <a href="http://159.75.21.251:3000/">
   <img src="https://img.shields.io/badge/👉_Try_AgentFlow_Now-http://159.75.21.251:3000-2196F3?style=for-the-badge&logo=rocket&logoColor=white" alt="Try AgentFlow" />
 </a>
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=PHclaw&color=2196F3&style=flat-square" alt="Profile views" />
 
