@@ -16,6 +16,12 @@
 <a href="https://github.com/PHclaw/smeltlab">
   <img src="https://img.shields.io/badge/🧪_SmeltLab-Just_Launched-FF6B35?style=for-the-badge" alt="SmeltLab" />
 </a>
+<a href="https://phclaw.github.io/">
+  <img src="https://img.shields.io/badge/🌐_Project_Wheel-My_Homepage-D97757?style=for-the-badge&logo=web&logoColor=white" alt="Homepage" />
+</a>
+<a href="https://github.com/Zaneph1">
+  <img src="https://img.shields.io/badge/🎓_Academic_GitHub-Zaneph1-8A7FA6?style=for-the-badge&logo=graduationcap&logoColor=white" alt="Academic GitHub" />
+</a>
 
 </div>
 
@@ -24,6 +30,8 @@
 ## About Me
 
 🐧 **PH penguin** — I build AI agents that solve real problems, not just demo problems.
+
+**149 original repos · 223 stars · TypeScript & Python** — explore them all on the interactive [project wheel](https://phclaw.github.io/) 🎡
 
 I believe great AI tools should deliver value to everyone — no prompt engineering, no environment setup, just upload your data and get results. Every project I build starts from a real pain point:
 
@@ -71,7 +79,9 @@ I believe great AI tools should deliver value to everyone — no prompt engineer
 </tr>
 </table>
 
-`22⭐ · 🔥 Most Popular Project`
+<img src="https://raw.githubusercontent.com/PHclaw/agentflow/master/assets/screens/02-dashboard.png" alt="AgentFlow dashboard — real product screenshot" width="720" />
+
+`46⭐ · 🔥 Most Popular Project`
 
 ---
 
@@ -118,6 +128,39 @@ Upload WeChat screenshots → AI analyzes true intent
 - Intent probability + real psychology + risk level
 - Copy-paste reply suggestions
 - **Solving real pain points > fancy tech**
+
+`2⭐`
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎨 [PromptLab](https://github.com/PHclaw/promptlab)
+**Visual Prompt Engineering Lab**
+
+Drag-and-drop canvas for building and testing LLM prompts.
+
+- Visual canvas, no config files
+- Template market with reusable patterns
+- Paired backend: [promptlab-server](https://github.com/PHclaw/promptlab-server)
+
+<img src="https://raw.githubusercontent.com/PHclaw/promptlab/main/screenshots/main-ui.png" alt="PromptLab UI" width="100%" />
+
+</td>
+<td width="50%" valign="top">
+
+#### 📸 [StreamStack](https://github.com/PHclaw/streamstack)
+**AI-Native Screen Recording Studio**
+
+Open-source Screen Studio alternative with AI voiceover.
+
+- Built-in AI narration & script generation
+- Screen recording → polished video, one pipeline
+- Type-safe codebase, actively developed
 
 `2⭐`
 
@@ -211,6 +254,8 @@ def my_contribution_philosophy():
 
 [![GitHub](https://img.shields.io/badge/GitHub-PHclaw-181717?style=for-the-badge&logo=github)](https://github.com/PHclaw)
 [![AgentFlow Live](https://img.shields.io/badge/🤖_AgentFlow_Live-Try_It_Now-2196F3?style=for-the-badge&logo=rocket&logoColor=white)](http://159.75.21.251:3000/)
+[![Homepage](https://img.shields.io/badge/🌐_Homepage-Project_Wheel-D97757?style=for-the-badge&logo=web&logoColor=white)](https://phclaw.github.io/)
+[![Academic](https://img.shields.io/badge/🎓_Academic-Zaneph1-8A7FA6?style=for-the-badge&logo=graduationcap&logoColor=white)](https://github.com/Zaneph1)
 
 ### 💭 Questions I'm Thinking About
 
